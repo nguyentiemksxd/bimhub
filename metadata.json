@@ -1,0 +1,6 @@
+{
+  "name": "BIMHub - Chia Sẻ Bản Vẽ & Thư Viện Revit",
+  "description": "Nền tảng chia sẻ bản vẽ xây dựng, Revit Family (.rfa), dự án (.rvt), xem bản vẽ 2D/3D BIM trực quan và quản lý thông số kỹ thuật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
